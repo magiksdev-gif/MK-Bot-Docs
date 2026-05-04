@@ -65,7 +65,7 @@
 
     <header>
         <h1>MK Duck Bot: Operational Policy</h1>
-        <p class="last-updated">Last Updated: 03/05/2026 (DD/MM/YY, GMT)</p>
+        <p class="last-updated">Last Updated: 04/05/2026 (DD/MM/YY, GMT)</p>
     </header>
 
     <section>
@@ -79,15 +79,19 @@
 
     <section>
         <h2>2. Information We Collect</h2>
-        <p>We collect minimal data required for kitchen management and staff quota tracking:</p>
+        <p>We collect data required for kitchen management, staff intelligence, and accountability tracking:</p>
         <ul>
             <li><strong>userId:</strong> Your unique Discord identifier.</li>
             <li><strong>Roblox Data:</strong> Your Roblox User ID and Username for rank synchronization and command
                 functionality.</li>
+            <li><strong>Account Intelligence:</strong> Discord and Roblox account ages, and server tenure, used for
+                security vetting and alt-detection.</li>
             <li><strong>Kitchen Metrics:</strong> Shift points, shifts attended, and sessions hosted.</li>
             <li><strong>Performance Logs:</strong> Inspection points and specific achievement records.</li>
+            <li><strong>Host Accountability:</strong> Automated logs of session duration and flags for early closures or
+                policy violations.</li>
             <li><strong>Disciplinary Records:</strong> Reasons for moderation actions (e.g., blacklists or hosting
-                restrictions) and moderator notes.</li>
+                restrictions) and private internal notes.</li>
         </ul>
     </section>
 
@@ -96,7 +100,7 @@
         <p>To maintain community safety and integrity, authorized staff members (<strong>Supervisors and
                 higher</strong>) may perform manual checks using bot information or publicly available platform data.
             These checks are limited to activity within MK-managed environments or public data required for rule
-            enforcement.</p>
+            enforcement. Automated systems monitor hosting performance to ensure accountability.</p>
     </section>
 
     <section>
@@ -111,8 +115,9 @@
         <ul>
             <li><strong>Operational Data:</strong> Records are retained as long as necessary for moderation, security,
                 and archival purposes.</li>
-            <li><strong>Purge Policy:</strong> When a user record is removed, data enters a <strong>30-day grace
-                    period</strong>. After this window, non-essential data is permanently purged from the database.</li>
+            <li><strong>Purge Policy:</strong> When a user record is removed (manually or via automated 30-day cleanup), 
+                data enters a <strong>30-day grace period</strong>. This cleanup is automatically triggered for users who 
+                leave the Discord server or are no longer part of the Kitchen Staff (Roblox demotion).</li>
             <li><strong>User Rights:</strong> Users may request access to their stored data or correction of inaccurate
                 records by contacting an administrator. Note that deleting certain data may result in the loss of shift
                 history and leaderboard placements.</li>
@@ -123,7 +128,8 @@
         <h2>6. Terms of Use</h2>
         <ul>
             <li><strong>Conduct:</strong> Users must not exploit bot systems to "farm" points or bypass kitchen
-                protocols.</li>
+                protocols. Hosts are responsible for maintaining shift integrity and avoiding early closures without
+                valid justification.</li>
             <li><strong>Age Requirement:</strong> MK Duck Bot services are intended for users 13 years of age or older
                 in accordance with Discord’s Terms of Service.</li>
             <li><strong>Liability:</strong> Developers and administrators are not responsible for any loss of data,
